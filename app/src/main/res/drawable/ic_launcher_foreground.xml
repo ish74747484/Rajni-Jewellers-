@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer premium gold ring -->
+    <path
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="1.8"
+        android:fillColor="#00000000"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z" />
+
+    <!-- Diamond table facet (center-top) in polished light gold -->
+    <path
+        android:fillColor="#F6E7B4"
+        android:pathData="M38,40 L70,40 L62,48 L46,48 Z" />
+
+    <!-- Top Left crown facet -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M38,40 L46,48 L28,48 Z" />
+
+    <!-- Top Right crown facet -->
+    <path
+        android:fillColor="#B78E1C"
+        android:pathData="M70,40 L80,48 L62,48 Z" />
+
+    <!-- Center Pavilion (triangle down) -->
+    <path
+        android:fillColor="#F0D375"
+        android:pathData="M46,48 L62,48 L54,74 Z" />
+
+    <!-- Left lower pavilion facet -->
+    <path
+        android:fillColor="#917112"
+        android:pathData="M28,48 L46,48 L54,74 Z" />
+
+    <!-- Right lower pavilion facet -->
+    <path
+        android:fillColor="#AF8410"
+        android:pathData="M62,48 L80,48 L54,74 Z" />
+        
+    <!-- Elegant decorative shimmer stars -->
+    <path
+        android:fillColor="#88D4AF37"
+        android:pathData="M24,28 Q28,28 28,24 Q28,28 32,28 Q28,28 28,32 Q28,28 24,28 Z" />
+    <path
+        android:fillColor="#88D4AF37"
+        android:pathData="M78,74 Q80,74 80,72 Q80,74 82,74 Q80,74 80,76 Q80,74 78,74 Z" />
+</vector>

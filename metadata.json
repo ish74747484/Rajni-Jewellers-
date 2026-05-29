@@ -1,0 +1,6 @@
+{
+  "name": "Rajni Jewellers",
+  "description": "Premium AI assistant for Rajni Jewellers: Automates social media marketing, catalog listing copy, push notifications, and high-end customer engagement templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
